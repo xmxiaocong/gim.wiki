@@ -1,1 +1,1 @@
-Welcome to the gim wiki!
+GIM是一个大并发，可扩展的在线服务框架！
